@@ -14,7 +14,7 @@ The Carduino app is not available on Google Play.  Hence it needs to be installe
 * Note: OpenCV is the name of the Open Source Computer Vision Library.  After installing this app, the Android device has a library for object detection and recognition.  Carduino uses that library to process images from the camera.
 
 ## Install Carduino app (the app produced by this code repository)
-* the app is easiest to install from Android Studio.  Instructions [here](compilation).
+* the app is easiest to install from Android Studio.  Instructions [here](apk).
 
 ## App permissions
 * since the app uses images from the camera to navigate, it requires permissions to use the Android camera.  If this step is not done, the App will work in "manual" drive mode, but fail in "auto" mode.  To grant permissions, on the Android device select Settings -> Apps -> Carduino -> permissions -> allows access to camera.
