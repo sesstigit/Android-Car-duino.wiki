@@ -4,6 +4,7 @@ The App code in this repository runs on an Android device (such as a mobile phon
 
 Instructions for using the code in this repository:
 * [Prerequisites](prerequisites)
-* [Compiling and running the code](compilation)
+* [Compilation using Android Studio](compilation)
 * [Android device setup](android)
 * [Installing the Carduino App](apk)
+* [Using Carduino - tips and tricks](using)
