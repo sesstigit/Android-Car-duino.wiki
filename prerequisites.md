@@ -2,7 +2,7 @@
 
 The Android Carduino App drives an RC car.  However, the car must be able to receive commands over bluetooth in a particular format, i.e. the prerequisite is that the car is running C++ Arduino code from repository: https://github.com/sesstigit/AndroidCar or equivalent.
 
-2. ** Windows PC for compiling Carduino App **
+2. **Windows PC for compiling Carduino App**
 
 The Windows PC needs the following installed:
  * [Android Studio](https://developer.android.com/studio/index.html): the main GUI for compiling the Carduino App
