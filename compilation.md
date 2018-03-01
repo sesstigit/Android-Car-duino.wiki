@@ -31,16 +31,16 @@ The main screen allows you to change some basic configuration options, and also 
 Bluetooth is used for all communication between the Android device and the App.  There are some hardcoded strings such as "carduino" MAC address, and the UUID for the SerialPortService ID.  All data sent over bluetooth is encoded/decoded using the Netstrings class.
 Java files are:
 - "AdvSettingsActivity" handles the advanced settings GUI screen.  It changes Autodrive settings.
-- "Autodrive" uses library autocv_java3 for processing camera images.  It gets sensor data from the car, and saves the values into the car object. Calls method drive().
-- "AutomaticCarDriver" uses opencv library to process images.  Only a single short method called "processImage" which calls Autodrive.drive() and BluetoothConnection.send().
+- "Autodrive" loads library autocv_java3 for processing camera images, and Autodrive for driving.  It seems to wrap the Autodrive C++ code in a Java class.
+- "AutomaticCarDriver" uses opencv library to process images.  The class only has a constructor and a method called "processImage" which calls Autodrive.drive() and BluetoothConnection.send().
 - "BluetoothConnection" has a method called runBT which established a bluetooth socket connection and in a new thread is processes incoming data, calling SensorData.handleInput() each time data is available. It also has a send method which encodes data.  A method sendToManualMode encodes direction instructions from the GUI.
 - "BluetoothPairing" lists the available bluetooth devices, and then pairs with the one chosen by the user.
-- "CameraActivity" is called when the user selects auto driving mode.  It seems to call AutomaticCarDriver() and logs debugging information.
+- "CameraActivity" is called when the user selects auto driving mode.  It calls AutomaticCarDriver() and logs debugging information to a view called "R.id.debugConsole".  The debug information is all the car sensor readings!
 - "carConfiguration" defines constants such as maxAngle and maxspeed.  Other constants are not used.
 - "Data"  this is just a dummy test class.  Can be removed because it is never used.
-- "MainActivity" sets up the main screen of the Android app GUI.  It then processes the OnClick methods, and depending which button was pressed, calls the appropriate activity (such as manual or auto driving).  
+- "MainActivity" sets up the main screen of the Android app GUI.  It then processes the OnClick methods, and depending which button was pressed, registers an Intent and then starts it, e.g. "startActivity(changeToCamera)" for autodriving, or "startActivity(changeToManual) for manual mode.  Only exception is parking which calls Autodrive directly. 
 - "ManualActivity" simply sends commands from the manual forward/back/left/right buttons over bluetooth to the car.
 - "Netstrings" simply provides a method to decode data from the car, and encode data to the car.
 - "PairDeviceActivity" displays the paired devices (from history) and allows the user to pair with any of those devices.
-- "SensorData" has setter methods for ultrasonic, infrared, gyro and razor sensors.  Also has the handleInput() method which gets data from the car (via bluetooth) and then calls the appropriate set method to update the internal model of what the car is doing.
+- "SensorData" has Autodrive param setter methods for ultrasonic, infrared, gyro and razor sensors after reading the values from the car via bluetooth using handleInput(). Note: the debug code is currently commented out.
 - "Settings" only enables/disables debug.
