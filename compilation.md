@@ -2,8 +2,6 @@
 Android Studio tutorial:
  = https://developer.android.com/studio/intro/index.html
 - gradle=build language.  You can configure gradle to output multiple apps with different configurations using the same source code.
-- shortcut for reformat indentation = ctrl-alt-L
-- shortcut for code completion = ctrl-space
 - systrace and logcat are used for debugging - they show memory usage etc.
 
 
@@ -15,11 +13,11 @@ Android Studio tutorial:
 * app and OpenCVLibrary build tools version updated to 27.0.2
 * Removed old OpenCV2411, and use OpenCV340 instead
  * import OpenCV340 module by pointing at its java directory
- * but android.hardware.camera2 does not work.  Fix???
-* change dependency from 2411 to 340 version
+ * removed references to android.hardware.camera2
+* change dependency from OpenCV 2411 to 340 version
 * fix in "Autodrive.java" file to load library "opencv_java3" instead of "opencv_java"
 * fix opencv.dir in local.properties
-* delete calss NativeCamResView as is uses a deprecated API
+* delete class NativeCamResView as it uses a deprecated API
 * Updated hardcoded MAC address of car Bluetooth device in 
 
 How the App works:
