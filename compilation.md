@@ -8,16 +8,15 @@ If you have not used Android Studio before, try the tutorial:
  - TBD
 
 ## Summary of Changes from Petroula version:
-* app\build.gradle updated "compileSdkVersion"
- * note: Gradle is the language used to build apps, e.g. build a different app version for each phone architecture.
-* app\build.gradle updated paths from Unix format to Windows format
-* updated gradle-wrapper.properties to "distributionUrl=https\://services.gradle.org/distributions/gradle-3.3-all.zip"
-* app and OpenCVLibrary build tools version updated to 27.0.2
-* Removed old OpenCV2411, and use OpenCV340 instead
- * import OpenCV340 module by pointing at its java directory
- * removed references to android.hardware.camera2
-* change dependency from OpenCV 2411 to 340 version
-* fix in "Autodrive.java" file to load library "opencv_java3" instead of "opencv_java"
-* fix opencv.dir in local.properties
-* delete class NativeCamResView as it uses a deprecated API
-* Updated hardcoded MAC address of car Bluetooth device in 
+* updated gradle version
+* updated "compileSdkVersion" in app\build.gradle
+* updated app\build.gradle paths from Unix format to Windows format. Can this be made cross-platform?
+* updated openCV from OpenCV2411 to OpenCV340
+* update app\build.gradle to produce a makefile Andriod.mk which recompiles the C++ autodrive library whenever the library code is changed.
+* changed advanced configuration options to support setting car max speed and max angle, as well as the sensitivity of the Canny line detection algorithm.
+* changed autodrive C++ library code:
+  * attempt to make it more modular and easy to maintain.
+  * changed the image normalisation algorithm to CLAHE.
+  * added support for both BGR and RGBA input images.
+  * made lane detection during initialisation more robust
+  * made line following more robust by steering the search box back to its initial localtion when a line is lost.
