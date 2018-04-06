@@ -1,6 +1,16 @@
 # Tips'n'Tricks for Using Carduino
 
-## Manual Mode
+## Auto Driving Mode
+
+For autodrive to work, require:
+ - a road where each lane is slightly wider than the car.
+ - the road can be single lane or multi-lane.  It will drive in the right lane.
+ - at startup, the car will self-calibrate.  It assumes a *straight section* of road for this step.
+
+If the car does not navigate well, performance improvements may be achieved using Advanced Settings page.
+* Each of the Advanced Settings and their effect is described [here](https://github.com/sesstigit/Android-Car-duino/blob/master/app/src/main/jni/Autodrive/src/imageprocessor/ImageConfig.h)
+
+## Manual Driving Mode
 
 Reversing a model car generally requires two steps:
 1. Apply the brake to stop - by pushing the trigger on the remote control forwards)
