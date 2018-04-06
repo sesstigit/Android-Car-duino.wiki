@@ -1,8 +1,8 @@
-![SES](images/ses.png)
+![SES](./images/ses.png)
   * [Home](./Home)
   * [Prerequisites, Dependencies](./prerequisites)
-  * [Compile using Android Studio](./compilation)
+  * [Compile in Android Studio](./compilation)
   * [Android Device Setup](./android)
-  * [Installing the Carduino App](./apk)
-  * [Using Carduino Tips](./using)
+  * [Install the Carduino App](./apk)
+  * [Carduino Tips](./using)
 
