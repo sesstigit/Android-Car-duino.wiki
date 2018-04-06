@@ -20,4 +20,4 @@ A full log of bluetooth communications can be captured on the Android phone.  Th
 ## Debugging the Android App
 Android Studio provided good debugging capabilities. Software errors and missing dependencies are flagged during the compilation process.
 
-The App can also be deployed to a "Virtual Device" and tested there. In this testing, the App is displayed on the computer screen inside a virtual phone. However, in this mode I don't think the app can communicate with the car.
+The App can also be deployed to a "Virtual Device" and tested there. In this testing, the App is displayed on the computer screen inside a virtual phone. However, in this mode functionality is limited.  It does not communicate with the car via bluetooth, and it does not have camera images (not that I could work out anyway).  However, it is useful to check basic App GUI functionality.

@@ -3,11 +3,12 @@
 The Carduino app is not available on Google Play.  Hence it needs to be installed directly from the computer where the Carduino app was compiled.  Installation occurs over USB.  To make this work, the following steps are required:
 
 ## Developer Options
-* Developer options are required to install apps over USB onto the Android device.  On Android, open the Settings app. (Only on Android 8.0 or higher) Select System. Scroll to the bottom and select About phone. Scroll to the bottom and tap Build number 7 times. Return to the previous screen to find Developer options near the bottom.
+* Developer options are required to install apps over USB onto the Android device.  By default they are disabled.
+* To enable developer options, open the Settings app. (Only on Android 8.0 or higher) Select System. Scroll to the bottom and select About phone. Scroll to the bottom and tap Build number 7 times. Return to the previous screen to find Developer options near the bottom.
 
 ## USB debug mode
 * On the Android device, open the Settings app, select Developer options, and then enable USB debugging
-* If this doesn't work, there are more instructions available [here](https://developer.android.com/studio/run/device.html)
+* If this doesn't work, see more instructions  [here](https://developer.android.com/studio/run/device.html)
 
 ## Install OpenCV Manager
 * "Open CV Manager" is available from Google Play.  On the Android device, open Google Play, search for "OpenCV Manager", and then install it.
