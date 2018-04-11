@@ -5,4 +5,5 @@
   * [Android Device Setup](./android)
   * [Install the Carduino App](./apk)
   * [Carduino Tips](./using)
+  * [Testing Autodrive Library](./Testing-Autodrive-Library)
 
