@@ -15,8 +15,8 @@ If you have not used Android Studio before, try the tutorial:
 * update app\build.gradle to produce a makefile Andriod.mk which recompiles the C++ autodrive library whenever the library code is changed.
 * changed advanced configuration options to support setting car max speed and max angle, as well as the sensitivity of the Canny line detection algorithm.
 * changed autodrive C++ library code:
-  * attempt to make it more modular and easy to maintain.
+  * attempt to make it more modular and easy to maintain by following [these coding standards](https://google.github.io/styleguide/cppguide.html).
   * changed the image normalisation algorithm to CLAHE.
   * added support for both BGR and RGBA input images.
-  * made lane detection during initialisation more robust
+  * made lane detection during initialisation more robust.
   * made line following more robust by steering the search box back to its initial localtion when a line is lost.
