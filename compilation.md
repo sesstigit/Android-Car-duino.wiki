@@ -6,6 +6,7 @@ If you have not used Android Studio before, try the tutorial:
 
 ## Compilation Steps
  - TBD
+ - Note: the autodrive library is all placed inside the namespace "Autodrive" to avoid name clashes such as make_unique() which is also in the std namespace.
 
 ## Summary of Changes from Petroula version:
 * updated gradle version
