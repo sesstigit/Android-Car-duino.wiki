@@ -2,7 +2,7 @@ All the image processing for the autonomous car is done in the C++ library "Auto
 
 Autodrive can be tested standalone using some example driver programs written for both Linux and Windows:
 
-Linux Driver programs:
+## Linux Driver programs
 ```
 cd $AUTODRIVE_HOME
 # Makefile compiles the library and the driver programs
@@ -15,7 +15,7 @@ cd Sample
 ./test_image_manip
 ```
 
-Windows Driver programs:
+## Windows Driver programs
 * cd VisualStudioSample/ConsoleApplication1/
 * Include test_drive.cpp into Visual Studio project
   * runs Autodrive on a lane-following video
