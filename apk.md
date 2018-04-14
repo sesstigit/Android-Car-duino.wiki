@@ -21,4 +21,11 @@ Steps are:
  - The app looks like this
 
 ![carduino app main screen](images/carduino.png)
+
+ - Turn the Car on to activate its bluetooth module
+ - On your mobile phone, enable bluetooth, and then pair with the Car.  A pairing code is required, but is normally 1234 or 0000.
+ - Launch the Carduino app
+ - Mount the phone on the car
+ - Modify settings and advanced settings if required
+ - Click on "Auto Drive" to start autonomous driving
  
