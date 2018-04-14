@@ -4,11 +4,11 @@ Steps are:
 ## Open Android Studio on your PC with the Android-Car-duino project
 
 ## Compile the project
-![android studio compile](img/android_studio_compile.png)
+![android studio compile](images/android_studio_compile.png)
 
 ## Install to phone
  - First connect your Android phone to the USB port of your PC
-![android studio run on mobile](img/android_studio_run_on_mobile.png)
+![android studio run on mobile](images/android_studio_run_on_mobile.png)
  - click on the play button
  - select the installation target, i.e. should be the name of your phone
  - click ok to begin the installation
@@ -20,5 +20,5 @@ Steps are:
  - You must grant the app permissions to use the phone's camera.  See settings -> apps -> Carduino -> permissions
  - The app looks like this
 
-![carduino app main screen](img/carduino.png)
+![carduino app main screen](images/carduino.png)
  
