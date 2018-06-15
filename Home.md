@@ -1,5 +1,27 @@
 This code is an Android app which autonomously drives a model car.  It uses the camera on the Android device to see the road, as well as making use of the car's sensors (infrared, ultrasound, gyroscope) to avoid obstacles.
 
+The code uses the opencv computer vision library to process images for navigation.  The concept is:
+* convert the colour image into grayscale for simplicity
+* apply edge detection as they should outline landmarks such as lane lines
+* highlight the lane lines by filling small spaces between edges
+* locate the lane lines and fit them to a curve, i.e. fit a polynomial function
+* from the two lane lines, identify if the car is in the correct position.  If not correct the position using a PID controller.
+* use the curvature to predict which way to turn the car.
+
+These steps can be seen in the following image with the thumbnails showing the grayscale edge detection, lane highlighting, and lane line detection.  The large image shows the detected lane area.
+
+The following video shows the lane lines being tracked as the software processes a video of a track.
+
+When dealing with real hardware (rather than just a video), things are a lot harder.  The software works, but with caveats due to the hardware!  This video shows the car struggling to run at slow speeds (the motor and gears are not designed for this task).  If the car travels any faster the image processing won't keep up and so the car will not navigate correctly (the old Android phone is too slow).  Also, when the lanes curve too sharply, the lane lines go out of view.  This is due to the Android phone camera not having a fisheye or wide-angle lens.
+https://youtu.be/YrO6NqYweGo
+[![Video of 1 lap of car](https://img.youtube.com/vi/YrO6NqYweGo/0.jpg)](https://www.youtube.com/watch?v=YrO6NqYweGo)
+
+Based on this experiment we would recommend:
+1) Fisheye lens on camera to have a wide field of view.  This should help navigation of sharp bends in tracks.
+2) Brushed motor to cope better with slow speeds.  Alternative is a pinion gear for slow speeds.  I.e. try navigating at slow speeds first, and then try faster.
+
+Note: fundamentally, this implementation uses a Software 1.0 stack as described by the [director of AI at Tesla](https://electrek.co/2018/06/11/tesla-ai-director-insights-autopilot-computer-vision-neural-net/).  Everything is programmed manually to detect and then follow the lane lines.  It can get confused by strange lighting, or by other lines on the track, e.g. the gap between tiles, or the skirting board of a wall.  A more modern approach is to use Software 2.0, as per [the Donkey Car](https://docs.donkeycar.com/guide/calibrate/).
+
 Installation Instructions:
 * [Prerequisites](prerequisites)
 * [Compilation using Android Studio](compilation)
