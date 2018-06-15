@@ -1,10 +1,11 @@
 This code is an Android app which autonomously drives a model car.  It uses the camera on the Android device to see the road, as well as making use of the car's sensors (infrared, ultrasound, gyroscope) to avoid obstacles.
 
 The code uses the opencv computer vision library to process images for navigation.  The concept is:
-* convert the colour image into grayscale for simplicity
-* apply edge detection as they should outline landmarks such as lane lines
+* convert the colour image into grayscale
+* apply edge detection to outline landmarks such as lane lines
 * highlight the lane lines by filling small spaces between edges
-* locate the lane lines and fit them to a curve, i.e. fit a polynomial function
+* apply a threshold to remove noise
+* locate the lane lines from the image and fit them to a curve, i.e. fit a polynomial function
 * from the two lane lines, identify if the car is in the correct position.  If not correct the position using a PID controller.
 * use the curvature to predict which way to turn the car.
 
