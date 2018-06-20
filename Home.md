@@ -4,7 +4,7 @@ The race for self-driving cars is on, e.g. Telsa's autopilot and Google's Waymo.
 The concept is to mount a mobile phone onto the RC car, and run an App on the phone to control the car steering and acceleration.  The Android App uses the phone's camera to see the road, and then sends commands to the RC car via Bluetooth to steer in a lane.  The App also makes use of the car's sensors (infrared, ultrasound, gyroscope) to avoid obstacles.
 
 ## Advanced Lane Finding
-The App looks like this in Advanced Lane Following mode:
+The App looks like this in Advanced Lane Following mode (click on the image for a video):
 [![Video of software lane tracking](https://img.youtube.com/vi/BqRXNolwQtA/0.jpg)](https://www.youtube.com/watch?v=BqRXNolwQtA)
 
 The App uses the opencv computer vision library to process images for navigation.  The navigation algorithm is applied to each camera image:
