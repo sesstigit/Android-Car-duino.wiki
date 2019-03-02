@@ -1,5 +1,7 @@
 # Installing Carduino to Android Phone
 
+**Note**: if you just want to install the app without modification, download the compiled apk file from [here](https://github.com/sesstigit/Android-Car-duino/blob/master/app/build/outputs/apk/app-universal-release.apk) and install it using these [Android instructions](https://www.androidpit.com/android-for-beginners-what-is-an-apk-file).  Otherwise continue these instructions ...
+
 Steps are:
 ## Open Android Studio on your PC with the Android-Car-duino project
 
